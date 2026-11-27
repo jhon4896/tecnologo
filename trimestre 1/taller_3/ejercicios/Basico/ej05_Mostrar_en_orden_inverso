@@ -1,1 +1,20 @@
+---
 
+## Pseudocódigo
+
+```text
+
+Algoritmo OrdenInverso
+	Definir datos, i Como Entero
+	Dimension datos[7]
+	
+	Para i <- 1 Hasta 7 Con Paso 1 Hacer
+		Escribir "Ingrese el numero entero ", i, ":"
+		Leer datos[i]
+	FinPara
+	
+	Escribir "Elementos en orden inverso:"
+	Para i <- 7 Hasta 1 Con Paso -1 Hacer
+		Escribir datos[i]
+	FinPara
+FinAlgoritmo
