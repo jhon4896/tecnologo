@@ -1,5 +1,8 @@
-**texto
+---
 
+## Pseudocódigo
+
+```text
 Funcion resultado <- EsPrimo(n)
     Definir d Como Entero
     Definir resultado Como Logico
