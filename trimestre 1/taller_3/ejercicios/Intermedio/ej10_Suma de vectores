@@ -1,0 +1,25 @@
+Algoritmo Ejercicio10_SumaVectores
+	Definir vecA, vecB, vecSuma, i Como Entero
+	Dimension vecA[5]
+	Dimension vecB[5]
+	Dimension vecSuma[5]
+	
+	Para i <- 1 Hasta 5 Con Paso 1 Hacer
+		Escribir "Ingrese vecA[", i, "]:"
+		Leer vecA[i]
+	FinPara
+	
+	Para i <- 1 Hasta 5 Con Paso 1 Hacer
+		Escribir "Ingrese vecB[", i, "]:"
+		Leer vecB[i]
+	FinPara
+	
+	Para i <- 1 Hasta 5 Con Paso 1 Hacer
+		vecSuma[i] <- vecA[i] + vecB[i]
+	FinPara
+	
+	Escribir "Vector suma:"
+	Para i <- 1 Hasta 5 Con Paso 1 Hacer
+		Escribir vecSuma[i]
+	FinPara
+FinAlgoritmo
