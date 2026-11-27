@@ -1,0 +1,26 @@
+Algoritmo Ejercicio15_ContarPrimosMatriz
+	Definir mat, i, j, d, cantPrimos, divisores Como Entero
+	Dimension mat[4,4]
+	
+	cantPrimos <- 0
+	Para i <- 1 Hasta 4 Con Paso 1 Hacer
+		Para j <- 1 Hasta 4 Con Paso 1 Hacer
+			Escribir "Ingrese mat[", i, ",", j, "]:"
+			Leer mat[i,j]
+			
+			Si mat[i,j] >= 2 Entonces
+				divisores <- 0
+				Para d <- 1 Hasta mat[i,j] Con Paso 1 Hacer
+					Si mat[i,j] MOD d = 0 Entonces
+						divisores <- divisores + 1
+					FinSi
+				FinPara
+				Si divisores = 2 Entonces
+					cantPrimos <- cantPrimos + 1
+				FinSi
+			FinSi
+		FinPara
+	FinPara
+	
+	Escribir "Cantidad de numeros primos en la matriz: ", cantPrimos
+FinAlgoritmo
