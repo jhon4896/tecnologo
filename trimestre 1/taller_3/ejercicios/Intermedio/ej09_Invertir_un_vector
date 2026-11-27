@@ -1,0 +1,24 @@
+Algoritmo Ejercicio9_InvertirVector
+	Definir original, invertido, i Como Entero
+	Dimension original[6]
+	Dimension invertido[6]
+	
+	Para i <- 1 Hasta 6 Con Paso 1 Hacer
+		Escribir "Ingrese el elemento ", i, ":"
+		Leer original[i]
+	FinPara
+	
+	Para i <- 1 Hasta 6 Con Paso 1 Hacer
+		invertido[i] <- original[7 - i]
+	FinPara
+	
+	Escribir "Vector original:"
+	Para i <- 1 Hasta 6 Con Paso 1 Hacer
+		Escribir original[i]
+	FinPara
+	
+	Escribir "Vector invertido:"
+	Para i <- 1 Hasta 6 Con Paso 1 Hacer
+		Escribir invertido[i]
+	FinPara
+FinAlgoritmo
