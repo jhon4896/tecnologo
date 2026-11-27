@@ -1,0 +1,23 @@
+## Pseudocódigo
+
+```text
+Algoritmo Ejercicio6_BuscarMenor
+	Definir nums, i, menor, posMenor Como Entero
+	Dimension nums[8]
+	
+	Para i <- 1 Hasta 8 Con Paso 1 Hacer
+		Escribir "Ingrese el numero entero ", i, ":"
+		Leer nums[i]
+	FinPara
+	
+	menor <- nums[1]
+	posMenor <- 1
+	Para i <- 2 Hasta 8 Con Paso 1 Hacer
+		Si nums[i] < menor Entonces
+			menor <- nums[i]
+			posMenor <- i
+		FinSi
+	FinPara
+	
+	Escribir "El numero menor es ", menor, " y esta en la posicion ", posMenor
+FinAlgoritmo
