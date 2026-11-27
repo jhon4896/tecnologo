@@ -1,5 +1,8 @@
-**pseint
-´´´´texto
+---
+
+## Pseudocódigo
+
+```text
 Algoritmo  mostrar_vector
 	Definir numeros, ubicacion Como Entero;
 	Dimension numeros(8);
