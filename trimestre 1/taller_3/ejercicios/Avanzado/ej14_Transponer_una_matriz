@@ -1,0 +1,29 @@
+Algoritmo Ejercicio14_TransponerMatriz
+	Definir mat, transpuesta, i, j Como Entero
+	Dimension mat[3,3]
+	Dimension transpuesta[3,3]
+	
+	Para i <- 1 Hasta 3 Con Paso 1 Hacer
+		Para j <- 1 Hasta 3 Con Paso 1 Hacer
+			Escribir "Ingrese mat[", i, ",", j, "]:"
+			Leer mat[i,j]
+			transpuesta[j,i] <- mat[i,j]
+		FinPara
+	FinPara
+	
+	Escribir "Matriz original (por filas):"
+	Para i <- 1 Hasta 3 Con Paso 1 Hacer
+		Escribir "Fila ", i, ":"
+		Para j <- 1 Hasta 3 Con Paso 1 Hacer
+			Escribir mat[i,j]
+		FinPara
+	FinPara
+	
+	Escribir "Matriz transpuesta (por filas):"
+	Para i <- 1 Hasta 3 Con Paso 1 Hacer
+		Escribir "Fila ", i, ":"
+		Para j <- 1 Hasta 3 Con Paso 1 Hacer
+			Escribir transpuesta[i,j]
+		FinPara
+	FinPara
+FinAlgoritmo
