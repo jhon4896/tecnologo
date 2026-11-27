@@ -1,68 +1,62 @@
-Proceso SistemaInventario
-    Definir inventario, productoBuscado Como Cadena;
-    Definir opcion, cantidad, i Como Entero;
-    Definir encontrado Como Logico;
-    Dimension inventario[10];
-    
-    cantidad <- 0;
-    opcion <- 0;
-    
+---
+
+## Pseudocódigo
+
+```text
+Algoritmo SistemaInventario
+    Definir inventario Como Caracter
+    Dimension inventario[10]
+    Definir opcionM, totalProd, i Como Entero
+    Definir productoBuscado Como Caracter
+    Definir encontrado Como Logico
+    totalProd <- 0
+    opcionM <- 0
     Mientras opcion <> 4 Hacer
-        Escribir "";
-        Escribir "=== SISTEMA DE INVENTARIO ===";
-        Escribir "1. Agregar producto";
-        Escribir "2. Listar productos";
-        Escribir "3. Buscar producto";
-        Escribir "4. Salir";
-        Escribir "Seleccione una opcion: ";
-        Leer opcion;
-        
+        Escribir "--- MENU INVENTARIO ---"
+        Escribir "1. Agregar producto"
+        Escribir "2. Listar productos"
+        Escribir "3. Buscar producto"
+        Escribir "4. Salir"
+        Leer opcion
         Segun opcion Hacer
             1:
-                Si cantidad < 10 Entonces
-                    cantidad <- cantidad + 1;
-                    Escribir "Ingrese el nombre del producto: ";
-                    Leer inventario[cantidad];
-                    Escribir "Producto agregado correctamente (", cantidad, "/10).";
+                Si totalProd < 10 Entonces
+                    totalProd <- totalProd + 1
+                    Escribir "Ingrese el nombre del producto:"
+                    Leer inventario[totalProd]
+                    Escribir "Producto agregado."
                 Sino
-                    Escribir "El inventario esta lleno (maximo 10 productos).";
+                    Escribir "Inventario lleno (maximo 10 productos)."
                 FinSi
-                
             2:
-                Si cantidad = 0 Entonces
-                    Escribir "El inventario esta vacio.";
+                Si totalProd = 0 Entonces
+                    Escribir "No hay productos registrados."
                 Sino
-                    Escribir "--- Lista de productos ---";
-                    Para i <- 1 Hasta cantidad Hacer
-                        Escribir i, ". ", inventario[i];
+                    Para i <- 1 Hasta totalProd Con Paso 1 Hacer
+                        Escribir i, ". ", inventario[i]
                     FinPara
                 FinSi
-                
             3:
-                Si cantidad = 0 Entonces
-                    Escribir "No hay productos registrados para buscar.";
+                Si totalProd = 0 Entonces
+                    Escribir "No hay productos para buscar."
                 Sino
-                    Escribir "Ingrese el nombre del producto a buscar: ";
-                    Leer productoBuscado;
-                    encontrado <- Falso;
-                    
-                    Para i <- 1 Hasta cantidad Hacer
-                        Si Mayusculas(inventario[i]) = Mayusculas(productoBuscado) Entonces
-                            Escribir "Producto encontrado en la posicion ", i, ": ", inventario[i];
-                            encontrado <- Verdadero;
+                    Escribir "Ingrese el nombre del producto a buscar:"
+                    Leer productoBuscado
+                    encontrado <- Falso
+                    Para i <- 1 Hasta totalProd Con Paso 1 Hacer
+                        Si Minusculas(inventario[i]) = Minusculas(productoBuscado) Entonces
+                            Escribir "Encontrado en la posicion ", i, ": ", inventario[i]
+                            encontrado <- Verdadero
                         FinSi
                     FinPara
-                    
-                    Si No encontrado Entonces
-                        Escribir "El producto no se encuentra en el inventario.";
+                    Si NO encontrado Entonces
+                        Escribir "Producto no encontrado."
                     FinSi
                 FinSi
-                
             4:
-                Escribir "Saliendo del sistema de inventario...";
-                
+                Escribir "Saliendo del sistema..."
             De Otro Modo:
-                Escribir "Opcion no valida. Intente nuevamente.";
+                Escribir "Opcion invalida."
         FinSegun
     FinMientras
-FinProceso
+FinAlgoritmo
