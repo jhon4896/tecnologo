@@ -1,0 +1,27 @@
+---
+
+## Pseudocódigo
+
+```text
+
+Algoritmo Ejercicio7_ContarValor
+	Definir nums, i, buscado, contador Como Entero
+	Dimension nums[10]
+	
+	Para i <- 1 Hasta 10 Con Paso 1 Hacer
+		Escribir "Ingrese el numero entero ", i, ":"
+		Leer nums[i]
+	FinPara
+	
+	Escribir "Ingrese el numero a contar:"
+	Leer buscado
+	
+	contador <- 0
+	Para i <- 1 Hasta 10 Con Paso 1 Hacer
+		Si nums[i] = buscado Entonces
+			contador <- contador + 1
+		FinSi
+	FinPara
+	
+	Escribir "El numero ", buscado, " aparece ", contador, " veces."
+FinAlgoritmo
