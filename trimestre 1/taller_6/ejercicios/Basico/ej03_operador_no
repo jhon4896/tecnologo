@@ -1,0 +1,10 @@
+Algoritmo ej03_operador_no
+	Definir esta_lloviendo Como Logico
+	Escribir "¿Esta lloviendo? (Verdadero/Falso):"
+	Leer esta_lloviendo
+	Si NO (esta_lloviendo) Entonces
+		Escribir "Puede salir sin paraguas."
+	Sino
+		Escribir "Lleve paraguas."
+	FinSi
+FinAlgoritmo
