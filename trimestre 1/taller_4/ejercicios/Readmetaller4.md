@@ -2,13 +2,9 @@
 
 ## Portada
 
-**Institución educativa:** [Nombre de la institución]  
-**Estudiante:** Jhon [Completa tus apellidos]  
-**Usuario:** jhon4896  
-**Asignatura:** [Nombre de la asignatura]  
-**Docente:** [Nombre del docente]  
-**Taller:** Taller 4 – Tipos de datos en programación  
-**Fecha:** 27 de noviembre de 2026  
+
+**Nombre:** JHON FERNANDO CASTAÑEDA MESA 
+**Fecha:** 28 de noviembre de 2026    
 
 ---
 
