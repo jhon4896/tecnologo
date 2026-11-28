@@ -1,0 +1,8 @@
+Algoritmo ej07_diferencia_aritmetica
+	Definir a Como Entero
+	Definir b Como Real
+	a <- trunc(10 / 3)
+	b <- 10.0 / 3.0
+	Escribir "Resultado entero (a): ", a
+	Escribir "Resultado real (b): ", b
+FinAlgoritmo
