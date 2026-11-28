@@ -1,0 +1,12 @@
+Algoritmo ej06_acceso_sistema
+	Definir password_correcta, cuenta_bloqueada Como Logico
+	Escribir "¿La contrasena es correcta? (Verdadero/Falso):"
+	Leer password_correcta
+	Escribir "¿La cuenta esta bloqueada? (Verdadero/Falso):"
+	Leer cuenta_bloqueada
+	Si password_correcta Y NO (cuenta_bloqueada) Entonces
+		Escribir "Acceso concedido."
+	Sino
+		Escribir "Acceso denegado."
+	FinSi
+FinAlgoritmo
