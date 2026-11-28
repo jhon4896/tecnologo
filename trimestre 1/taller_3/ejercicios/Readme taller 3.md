@@ -3,11 +3,9 @@
 
 ## Portada
 
-**Nombre:** Jhon [Completa tus apellidos]  
-**Fecha:** 27 de noviembre de 2026  
-**Título:** Taller 3 – Arreglos  
-**Asignatura:** [Nombre de la asignatura]  
-**Docente:** [Nombre del docente]
+**Nombre:** JHON FERNANDO CASTAÑEDA MESA 
+**Fecha:** 28 de noviembre de 2026  
+
 
 ---
 
