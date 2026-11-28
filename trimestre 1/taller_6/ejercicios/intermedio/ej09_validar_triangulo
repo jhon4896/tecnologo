@@ -1,0 +1,14 @@
+Algoritmo ej09_validar_triangulo
+	Definir a, b, c Como Real
+	Escribir "Ingrese el lado a:"
+	Leer a
+	Escribir "Ingrese el lado b:"
+	Leer b
+	Escribir "Ingrese el lado c:"
+	Leer c
+	Si (a + b > c) Y (a + c > b) Y (b + c > a) Entonces
+		Escribir "Los lados forman un triangulo valido."
+	Sino
+		Escribir "Los lados NO forman un triangulo valido."
+	FinSi
+FinAlgoritmo
