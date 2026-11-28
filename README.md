@@ -22,7 +22,7 @@ Cada ejercicio incluye:
 ### Nivel Básico
 | N° | Ejercicio | Enlace al Archivo |
 | :---: | :--- | :--- |
-| **01** | [Cálculo de Promedio de Notas](./ejercicios/basico/ej01_promedio.md) | [Ver solución](./ejercicios/basico/ej01_promedio.md) |
+| **01** | [Cálculo de Promedio de Notas](./ejercicios/basico/ej01_promedio.md) | [Ver solución](./trimestre_1/ejercicios/basico/ej01_promedio.md) |
 | **02** | [Cálculo de Área y Perímetro de un Rectángulo](./ejercicios/basico/ej02_rectangulo.md) | [Ver solución](./ejercicios/basico/ej02_rectangulo.md) |
 | **03** | [Determinar si un Número es Positivo, Negativo o Cero](./ejercicios/basico/ej03_positivo_negativo.md) | [Ver solución](./ejercicios/basico/ej03_positivo_negativo.md) |
 | **04** | [Calculadora Básica con Menú de Opciones](./ejercicios/basico/ej04_calculadora.md) | [Ver solución](./ejercicios/basico/ej04_calculadora.md) |
