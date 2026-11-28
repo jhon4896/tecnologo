@@ -1,0 +1,8 @@
+Algoritmo ej01_area_circulo
+	Definir radio, area, pi Como Real
+	pi <- 3.1416
+	Escribir "Digite el radio del circulo:"
+	Leer radio
+	area <- pi * radio * radio
+	Escribir "El area es: ", area
+FinAlgoritmo
