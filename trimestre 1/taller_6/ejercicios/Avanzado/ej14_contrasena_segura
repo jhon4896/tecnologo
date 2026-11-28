@@ -1,0 +1,16 @@
+Algoritmo ej14_contrasena_segura
+	Definir longitud_ok, tiene_mayuscula, tiene_numero, tiene_especial Como Logico
+	Escribir "¿Longitud de al menos 8 caracteres? (Verdadero/Falso):"
+	Leer longitud_ok
+	Escribir "¿Contiene al menos una mayuscula? (Verdadero/Falso):"
+	Leer tiene_mayuscula
+	Escribir "¿Contiene al menos un numero? (Verdadero/Falso):"
+	Leer tiene_numero
+	Escribir "¿Contiene al menos un caracter especial? (Verdadero/Falso):"
+	Leer tiene_especial
+	Si longitud_ok Y tiene_mayuscula Y tiene_numero Y tiene_especial Entonces
+		Escribir "Contrasena segura."
+	Sino
+		Escribir "Contrasena insegura."
+	FinSi
+FinAlgoritmo
