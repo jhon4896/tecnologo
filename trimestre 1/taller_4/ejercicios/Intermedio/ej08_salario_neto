@@ -1,0 +1,9 @@
+Algoritmo ej08_salario_neto
+	Definir salario_bruto, descuento, salario_neto Como Real
+	Escribir "Ingrese el salario bruto:"
+	Leer salario_bruto
+	Escribir "Ingrese el porcentaje de descuento (ej. 0.10 para 10%):"
+	Leer descuento
+	salario_neto <- salario_bruto - (salario_bruto * descuento)
+	Escribir "El salario neto es: ", salario_neto
+FinAlgoritmo
