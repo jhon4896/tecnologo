@@ -1,0 +1,12 @@
+Algoritmo ej02_numero_positivo
+	Definir num Como Real
+	Definir es_positivo Como Logico
+	Escribir "Ingrese un numero:"
+	Leer num
+	es_positivo <- (num > 0)
+	Si es_positivo Entonces
+		Escribir "El numero es positivo."
+	Sino
+		Escribir "El numero no es positivo."
+	FinSi
+FinAlgoritmo
