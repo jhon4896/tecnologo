@@ -1,0 +1,12 @@
+Algoritmo ej04_y_con_no
+	Definir tengo_dinero, esta_cerrado Como Logico
+	Escribir "¿Tiene dinero? (Verdadero/Falso):"
+	Leer tengo_dinero
+	Escribir "¿Esta cerrado? (Verdadero/Falso):"
+	Leer esta_cerrado
+	Si (tengo_dinero) Y NO (esta_cerrado) Entonces
+		Escribir "Puede comprar en la tienda."
+	Sino
+		Escribir "No puede comprar en la tienda."
+	FinSi
+FinAlgoritmo
