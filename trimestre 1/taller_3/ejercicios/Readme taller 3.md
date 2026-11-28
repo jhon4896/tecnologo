@@ -1,5 +1,5 @@
 
-# Taller 3 – Arreglos
+## Taller: Manejo de Arrays en Lógica de Programación
 
 ## Portada
 
