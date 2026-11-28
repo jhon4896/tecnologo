@@ -1,5 +1,5 @@
 
-# Ejercicio 12: Búsqueda de Números Primos en un Rango
+# Ejercicio 13: Búsqueda de Números Primos en un Rango
 
 ## Enunciado
 Desarrollar un algoritmo que permita ingresar dos números enteros que representen el límite inferior y el límite superior de un rango. Posteriormente, el algoritmo deberá recorrer todos los números comprendidos entre dichos límites y determinar cuáles son números primos, mostrando en pantalla cada uno de ellos.
