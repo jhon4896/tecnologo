@@ -1,4 +1,4 @@
-# TALLER 5 – PRUEBA DE ESCRITORIO
+# Taller 5: Pruebas de Escritorio en Lógica de Programación
 
 ## Portada
 
