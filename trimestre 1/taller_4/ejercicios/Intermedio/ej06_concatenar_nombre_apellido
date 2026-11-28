@@ -1,0 +1,9 @@
+Algoritmo ej06_concatenar_nombre_apellido
+	Definir nombre, apellido, nombre_completo Como Cadena
+	Escribir "Ingrese su nombre:"
+	Leer nombre
+	Escribir "Ingrese su apellido:"
+	Leer apellido
+	nombre_completo <- nombre + " " + apellido
+	Escribir "Nombre completo: ", nombre_completo
+FinAlgoritmo
