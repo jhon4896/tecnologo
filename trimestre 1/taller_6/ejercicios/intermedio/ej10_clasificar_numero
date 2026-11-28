@@ -1,0 +1,15 @@
+Algoritmo ej10_clasificar_numero
+	Definir num Como Entero
+	Definir es_positivo, es_par, es_negativo, es_impar Como Logico
+	Escribir "Ingrese un numero entero:"
+	Leer num
+	es_positivo <- (num > 0)
+	es_par <- (num MOD 2 = 0)
+	es_negativo <- (num < 0)
+	es_impar <- (num MOD 2 <> 0)
+	Si (es_positivo Y es_par) O (es_negativo Y es_impar) Entonces
+		Escribir "El numero es ESPECIAL."
+	Sino
+		Escribir "El numero NO es especial."
+	FinSi
+FinAlgoritmo
