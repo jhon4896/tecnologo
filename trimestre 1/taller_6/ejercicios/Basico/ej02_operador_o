@@ -1,0 +1,10 @@
+Algoritmo ej02_operador_o
+	Definir dia Como Cadena
+	Escribir "Ingrese el dia de la semana (en minusculas y sin tilde):"
+	Leer dia
+	Si (dia = "sabado") O (dia = "domingo") Entonces
+		Escribir "Es fin de semana."
+	Sino
+		Escribir "No es fin de semana."
+	FinSi
+FinAlgoritmo
