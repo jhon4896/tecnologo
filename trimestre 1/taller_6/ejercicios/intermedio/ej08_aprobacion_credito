@@ -1,0 +1,14 @@
+Algoritmo ej08_aprobacion_credito
+	Definir ingresos_mayores_1000, sin_deudas, tiene_fiador Como Logico
+	Escribir "¿Ingresos mayores a $1000? (Verdadero/Falso):"
+	Leer ingresos_mayores_1000
+	Escribir "¿No tiene deudas? (Verdadero/Falso):"
+	Leer sin_deudas
+	Escribir "¿Tiene fiador? (Verdadero/Falso):"
+	Leer tiene_fiador
+	Si (ingresos_mayores_1000 Y sin_deudas) O tiene_fiador Entonces
+		Escribir "Credito aprobado."
+	Sino
+		Escribir "Credito no aprobado."
+	FinSi
+FinAlgoritmo
