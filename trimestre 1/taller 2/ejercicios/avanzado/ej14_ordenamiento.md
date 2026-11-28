@@ -1,5 +1,5 @@
 
-# Ejercicio 13: Ordenamiento de un Vector mediante el Método Burbuja
+# Ejercicio 14: Ordenamiento de un Vector mediante el Método Burbuja
 
 ## Enunciado
 Desarrollar un algoritmo que permita almacenar 8 números enteros en un vector (arreglo unidimensional), para posteriormente ordenarlos de menor a mayor utilizando el método de ordenamiento burbuja, mostrando finalmente el vector ordenado.
