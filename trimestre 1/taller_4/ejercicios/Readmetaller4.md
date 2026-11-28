@@ -1,4 +1,4 @@
-# TALLER 4: TIPOS DE DATOS EN PROGRAMACIÓN
+## Taller 4 : Tipos de Datos en Lógica de Programación
 
 ## Portada
 
