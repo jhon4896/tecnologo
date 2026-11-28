@@ -1,0 +1,19 @@
+Algoritmo ej04_contar_pares_impares
+	Definir v, i, pares, impares Como Entero
+	Dimension v[5]
+	Para i <- 1 Hasta 5 Con Paso 1 Hacer
+		Escribir "Digite el numero ", i, ":"
+		Leer v[i]
+	FinPara
+	pares <- 0
+	impares <- 0
+	Para i <- 1 Hasta 5 Con Paso 1 Hacer
+		Si v[i] MOD 2 = 0 Entonces
+			pares <- pares + 1
+		Sino
+			impares <- impares + 1
+		FinSi
+	FinPara
+	Escribir "Cantidad de pares: ", pares
+	Escribir "Cantidad de impares: ", impares
+FinAlgoritmo
