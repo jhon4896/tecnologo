@@ -1,0 +1,12 @@
+Algoritmo ej09_caracter_vocal
+	Definir car Como Caracter
+	Definir es_vocal Como Logico
+	Escribir "Ingrese un caracter:"
+	Leer car
+	es_vocal <- (car = "a") O (car = "e") O (car = "i") O (car = "o") O (car = "u") O (car = "A") O (car = "E") O (car = "I") O (car = "O") O (car = "U")
+	Si es_vocal Entonces
+		Escribir "Es una vocal."
+	Sino
+		Escribir "No es una vocal."
+	FinSi
+FinAlgoritmo
