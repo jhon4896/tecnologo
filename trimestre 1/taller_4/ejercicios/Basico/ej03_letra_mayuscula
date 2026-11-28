@@ -1,0 +1,7 @@
+Algoritmo ej03_letra_mayuscula
+	Definir letra, mayuscula Como Caracter
+	Escribir "Ingrese una letra minuscula:"
+	Leer letra
+	mayuscula <- letra - 32
+	Escribir "En mayuscula es: ", mayuscula
+FinAlgoritmo
