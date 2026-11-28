@@ -1,0 +1,10 @@
+| Paso | Instrucción | Memoria (`a`) | Memoria (`b`) | Memoria (`resultado`) | Pantalla |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 1 | `Inicio` | - | - | - | (vacía) |
+| 2 | `Escriba "Digite el primer número:"` | - | - | - | `"Digite el primer número:"` |
+| 3 | `Lea a` | **5** | - | - | `"Digite el primer número:"` |
+| 4 | `Escriba "Digite el segundo número:"` | 5 | - | - | `"Digite el primer número:"`<br>`"Digite el segundo número:"` |
+| 5 | `Lea b` | 5 | **3** | - | `"Digite el primer número:"`<br>`"Digite el segundo número:"` |
+| 6 | `resultado = a + b` | 5 | 3 | **8** | `"Digite el primer número:"`<br>`"Digite el segundo número:"` |
+| 7 | `Escriba "El resultado es: ", resultado` | 5 | 3 | 8 | `"Digite el primer número:"`<br>`"Digite el segundo número:"`<br>`"El resultado es: 8"` |
+| 8 | `Fin` | 5 | 3 | 8 | `"El resultado es: 8"` |
